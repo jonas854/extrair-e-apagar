@@ -12,7 +12,7 @@ zip, rar, 7z, tar, tar.gz, tar.xz, tar.bz2, tgz, tbz2, bz2, gz, Z, lz4, lzma, xz
 
 1. Baixe o script ou clone o repositório:
    ```bash
-   git clone git@github.com:jonas854/extrair-e-apagar.git
+   git clone https://github.com/jonas854/extrair-e-apagar
    cd extrair-e-apagar
    ```
 
